@@ -1,5 +1,5 @@
 from selenium.webdriver.common.by import By
-from src.test.utils.commom_utils import webdriver_wait
+from src.test.Utils.common_utils import webdriver_wait
 
 
 class LoginPage:
